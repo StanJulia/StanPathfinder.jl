@@ -1,0 +1,9 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+StanPathfinder = "e8ee4b5e-54b2-4408-8575-c3c89e582a15"
+
+[sources]
+StanPathfinder = {path = ".."}
+
+[compat]
+Documenter = "1"

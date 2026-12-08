@@ -1,11 +1,11 @@
 # StanPathfinder.jl
 
-| **Project Status**          |  **Build Status** |
-|:---------------------------:|:-----------------:|
-|![][project-status-img] | ![][CI-build] |
+| **Project Status**          | **Documentation** |  **Build Status** |
+|:---------------------------:|:-----------------:|:-----------------:|
+|![][project-status-img] | [![][docs-dev-img]][docs-dev-url] | ![][CI-build] |
 
 [docs-dev-img]: https://img.shields.io/badge/docs-dev-blue.svg
-[docs-dev-url]: https://stanjulia.github.io/StanPathfinder.jl/latest
+[docs-dev-url]: https://stanjulia.github.io/StanPathfinder.jl/dev
 
 [docs-stable-img]: https://img.shields.io/badge/docs-stable-blue.svg
 [docs-stable-url]: https://stanjulia.github.io/StanPathfinder.jl/stable
