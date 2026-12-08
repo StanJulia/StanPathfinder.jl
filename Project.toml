@@ -1,6 +1,6 @@
 name = "StanPathfinder"
 uuid = "e8ee4b5e-54b2-4408-8575-c3c89e582a15"
-version = "1.1.1"
+version = "1.1.2"
 authors = ["Rob J Goedman <goedman@mac.com>"]
 
 [deps]
